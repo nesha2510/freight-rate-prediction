@@ -1,0 +1,36 @@
+{
+  "data_quality": {
+    "train_rows": 48000,
+    "val_rows": 12000,
+    "train_date_range": [
+      "2025-01-01",
+      "2025-10-31"
+    ],
+    "val_date_range": [
+      "2025-11-01",
+      "2025-12-31"
+    ],
+    "missing_weight_train": 300,
+    "missing_weight_val": 165,
+    "missing_market_index_train": 374,
+    "missing_market_index_val": 249,
+    "negative_weight_train": 292,
+    "negative_weight_val": 145,
+    "target_outliers_removed": 677,
+    "target_outlier_pct": 1.4104166666666667
+  },
+  "cv_mean_all": {
+    "all_MAE": 110.71703104473775,
+    "all_RMSE": 629.8931334214669,
+    "all_MAPE_%": 4.787864215729558,
+    "all_MdAPE_%": 2.187065699239405,
+    "all_R2": 0.8254807996214469
+  },
+  "cv_mean_clean": {
+    "clean_MAE": 56.88053707127797,
+    "clean_RMSE": 80.8038637103023,
+    "clean_MAPE_%": 2.4211867922312202,
+    "clean_MdAPE_%": 2.1569170036535263,
+    "clean_R2": 0.996126198061854
+  }
+}
